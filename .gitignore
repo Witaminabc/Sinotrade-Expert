@@ -35,8 +35,6 @@
 # ======================
 # ПЛАГИНЫ через COMPOSER (игнорируются)
 # ======================
-/wp-content/plugins/advanced-custom-fields/
-/wp-content/plugins/advanced-custom-fields-pro/
 /wp-content/plugins/tinymce-advanced/
 /wp-content/plugins/akismet/
 /wp-content/plugins/all-in-one-seo-pack/
@@ -44,14 +42,12 @@
 /wp-content/plugins/contact-form-7/
 /wp-content/plugins/contact-form-cfdb7/
 /wp-content/plugins/cookie-law-info/
-/wp-content/plugins/mihdan-index-now/
 /wp-content/plugins/duplicator/
 /wp-content/plugins/easy-wp-smtp/
 /wp-content/plugins/enable-svg-webp-ico-upload/
 /wp-content/plugins/add-search-to-menu/
 /wp-content/plugins/optinmonster/
 /wp-content/plugins/relevanssi/
-/wp-content/plugins/updraftplus/
 /wp-content/plugins/wp-fastest-cache/
 /wp-content/plugins/wp-search-with-algolia/
 /wp-content/plugins/wp-sitemap-page/

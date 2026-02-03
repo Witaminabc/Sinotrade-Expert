@@ -21,7 +21,6 @@
         "johnpbloch/wordpress": "^6.0",
         "composer/installers": "^2.0",
 
-        "wpackagist-plugin/advanced-custom-fields": "^5.12",
         "wpackagist-plugin/tinymce-advanced": "^5.9",
         "wpackagist-plugin/akismet": "^5.3",
         "wpackagist-plugin/all-in-one-seo-pack": "^4.8",
