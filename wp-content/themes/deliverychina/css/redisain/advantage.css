@@ -1,0 +1,158 @@
+.s-advantage{
+    background-color: white;
+    padding: 100px 0;
+    font-family: Gilroy;
+
+}
+.s-advantage .s-advantage-wrap{
+    margin: 0 auto;
+}
+.main__slider_wrapper {
+    margin-bottom: 100px;background-color: #181d26;
+}
+.s-advantage-title{
+    font-family: Gilroy;
+    font-weight: 400;
+    font-size: 54px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin:50px 0;
+
+}
+
+
+
+
+
+
+.s-advantage .s-advantage__blocks {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    gap: 2rem;
+    -webkit-box-align: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch
+}
+
+.s-advantage .s-advantage__blocks .s-advantage__block {
+    width: 25%;
+    position: relative;
+    z-index: 1000;
+    -ms-flex-item-align: stretch;
+    align-self: stretch
+}
+
+.s-advantage .s-advantage__blocks .s-advantage__block .s-advantage__block-count {
+    position: absolute;
+    right: 10px;
+    top: -25px;
+    font-family: Gilroy;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-align: end;
+    padding-right: 5px;
+    z-index: -1
+}
+
+.s-advantage .s-advantage__blocks .s-advantage__block .s-advantage__block-content {
+    z-index: 1000;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    height: 100%;
+    top: 20px;
+    gap: .7rem;
+    background-color: #fff;
+    padding: 20px 30px;
+    -webkit-box-shadow: 0 0 10px 10px rgba(255, 0, 0, .3);
+    box-shadow: 0 0 10px 10px rgba(255, 0, 0, .3)
+}
+
+.s-advantage .s-advantage__blocks .s-advantage__block .s-advantage__block-content .s-advantage__block-title {
+    font-family: Gilroy;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0
+}
+
+.s-advantage .s-advantage__blocks .s-advantage__block .s-advantage__block-content .s-advantage__block-text {
+    font-family: Gilroy;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 130%;
+    letter-spacing: 0
+}
+
+.s-advantage .s-advantage__blocks .s-advantage__block .s-advantage__block-content .s-advantage__block-img img {
+    height: 68px
+}
+
+.s-advantage .s-advantage__blocks .s-advantage__block .s-advantage__block-content:hover {
+    background: -webkit-gradient(linear, right top, left top, from(#CE0708), to(#F62F30));
+    background: -o-linear-gradient(right, #CE0708 0, #F62F30 100%);
+    background: linear-gradient(270deg, #CE0708 0, #F62F30 100%)
+}
+
+.s-advantage .s-advantage__blocks .s-advantage__block .s-advantage__block-content:hover .s-advantage__block-text, .s-advantage .s-advantage__blocks .s-advantage__block .s-advantage__block-content:hover .s-advantage__block-title {
+    color: #fff
+}
+
+.s-advantage .s-advantage__blocks .s-advantage__block .s-advantage__block-content:hover .s-advantage__block-img {
+    -webkit-filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(289deg) brightness(106%) contrast(108%);
+    filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%) hue-rotate(289deg) brightness(106%) contrast(108%)
+}
+
+@media (min-width: 200px) and (max-width: 768px) {
+    .s-advantage .s-advantage__blocks {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+        gap: 2rem;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap
+    }
+
+    .s-advantage .s-advantage__blocks .s-advantage__block {
+        width: 100%;
+        margin: 0 auto;
+        max-width: 450px
+    }
+    .s-advantage-title {
+        text-align: center;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1279px) {
+    .s-advantage .s-advantage__blocks {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+        gap: 2rem;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap
+    }
+    .s-advantage-title {
+        text-align: center;
+    }
+    .s-advantage .s-advantage__blocks .s-advantage__block {
+        width: calc(50% - 1rem);
+        margin: 0 auto
+    }
+}

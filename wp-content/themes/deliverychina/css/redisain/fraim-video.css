@@ -1,0 +1,51 @@
+.fraim-video{
+    background-color: black;
+    margin: 0 auto;
+}
+.fraim-video-wrap{
+    background-color: black;
+
+}
+.fraim-video-title{
+    text-align: start;
+    margin: 0 auto 40px auto;
+    font-family: Gilroy;
+    font-weight: 400;
+    font-size: 54px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    background-color: black;
+    max-width: 100%;
+
+}
+.fraim-video-mobile{
+    display: none;
+}
+.fraim-video-pc{
+    display: block;
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+    .fraim-video-title {
+        text-align: center;
+    }
+    .fraim-video {
+        overflow: hidden;
+    }
+
+
+}
+@media (min-width: 200px) and (max-width: 768px) {
+    .fraim-video-mobile{
+        display: block;
+    }
+    .fraim-video-pc{
+        display: none;
+    }
+    .fraim-video-title {
+        text-align: center;
+    }
+    .fraim-video {
+        overflow: hidden;
+    }
+}

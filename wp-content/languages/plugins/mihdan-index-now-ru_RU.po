@@ -1,0 +1,288 @@
+# Translation of Plugins - CrawlWP SEO &#8211; Instant Search Engine Indexing &amp; SEO Performance Monitor - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - CrawlWP SEO &#8211; Instant Search Engine Indexing &amp; SEO Performance Monitor - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-04-23 05:44:46+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - CrawlWP SEO &#8211; Instant Search Engine Indexing &amp; SEO Performance Monitor - Stable (latest release)\n"
+
+#: src/Views/WPOSA.php:2306
+msgid "Invalid section name"
+msgstr "Указан неверный идентификатор формы"
+
+#: src/Views/WPOSA.php:2297
+msgid "You have no rights to do this"
+msgstr "У вас нет прав для совершения данного действия"
+
+#: src/Views/WPOSA.php:1596
+msgid "Are you sure?"
+msgstr "Вы уверены? Операцию нельзя отменить!"
+
+#: src/Views/WPOSA.php:1417
+msgid "Reset Form"
+msgstr "Очистить форму"
+
+#: src/Views/Settings.php:769
+msgid "Expires In"
+msgstr "Работает до"
+
+#: src/Views/Settings.php:575
+msgid "HTTP error"
+msgstr "Ошибка HTTP"
+
+#: src/Views/Settings.php:527
+msgid "You can also install our other useful plugins."
+msgstr "Вы также можете установить другие плагины автора."
+
+#: src/Views/Settings.php:301
+msgid "60 minutes"
+msgstr "60 минут"
+
+#: src/Views/Settings.php:300
+msgid "30 minutes"
+msgstr "30 минут"
+
+#: src/Views/Settings.php:299
+msgid "20 minutes"
+msgstr "20 минут"
+
+#: src/Views/Settings.php:298
+msgid "10 minutes"
+msgstr "10 минут"
+
+#: src/Views/Settings.php:297
+msgid "5 minutes"
+msgstr "5 минут"
+
+#: src/Views/Settings.php:296
+msgid "2 minutes"
+msgstr "2 минуты"
+
+#: src/Views/Settings.php:295
+msgid "1 minute"
+msgstr "1 минута"
+
+#: src/Views/Settings.php:292
+msgid "Ping Delay"
+msgstr "Задержка"
+
+#: src/Views/Settings.php:282
+msgid "Show last update column"
+msgstr "Показывать колонку со времем последнего уведомления"
+
+#: src/Views/Settings.php:253
+msgid "Post updated"
+msgstr "Запись обновлена"
+
+#: src/Main.php:266
+msgid "Notify the search engine"
+msgstr "Уведомить поисковую систему об обновлении"
+
+#: src/Main.php:233
+msgid "IndexNow: Last Update"
+msgstr "IndexNow: Время последнего уведомления"
+
+#: src/Views/Settings.php:293
+msgid "Delay between notifications for a single URL"
+msgstr "Задержка между уведомлениями для одного URL"
+
+#: src/Views/WPOSA.php:1323
+msgid "Secondary Navigation"
+msgstr "Дополнительная навигация"
+
+#: src/Views/Settings.php:726
+msgid "Client secret"
+msgstr "Client secret"
+
+#: src/Views/Settings.php:716
+msgid "ClientID"
+msgstr "ClientID"
+
+#: src/Views/Settings.php:272
+msgid "Disable for Bulk Edit"
+msgstr "Отключить на экране Bulk Edit"
+
+#: src/Views/Settings.php:351
+msgid "Seznam"
+msgstr "Seznam"
+
+#: src/Providers/Naver/NaverIndexNow.php:19
+#: src/Providers/Seznam/SeznamIndexNow.php:19
+msgid "Seznam IndexNow"
+msgstr "Seznam IndexNow"
+
+#: src/Providers/Google/GoogleWebmaster.php:32
+msgid "Google Webmaster"
+msgstr "Веб-мастер Google"
+
+#: src/Views/Settings.php:678
+msgid "Google JSON Key"
+msgstr "Ключ Google JSON"
+
+#: src/Views/Settings.php:263
+msgid "Term added"
+msgstr "Добавлен терм"
+
+#: src/Views/Settings.php:243
+msgid "Post added"
+msgstr "Добавлена запись"
+
+#: src/Views/Settings.php:222
+msgid "Taxonomies"
+msgstr "Таксономии"
+
+#: src/Views/Settings.php:485
+msgid "Outgoing requests"
+msgstr "Логировать исходящие запросы"
+
+#: src/Views/Settings.php:505
+msgid "Bulk Actions"
+msgstr "Логировать действия над таблицей"
+
+#: src/Views/WPOSA.php:1095
+msgid "Submit"
+msgstr "Отправить"
+
+#: src/Views/Settings.php:767
+msgid "Get Token"
+msgstr "Получить токен"
+
+#: src/Views/Settings.php:766
+msgid "Update Token"
+msgstr "Обновить токен"
+
+#: src/Providers/Yandex/YandexWebmaster.php:26
+msgid "Yandex Webmaster"
+msgstr "Яндекс.Вебмастер"
+
+#: src/IndexNowAbstract.php:267
+msgid "Bot checked the key file"
+msgstr "Бот проверил файл ключа"
+
+#: src/Views/WPOSA.php:1441
+msgid "Click to show Help tab"
+msgstr "Щёлкни для получения помощи"
+
+#: src/Views/Settings.php:669
+msgid "Google API"
+msgstr "Google API"
+
+#: src/Views/Settings.php:706
+msgid "Yandex API"
+msgstr "Yandex API"
+
+#: src/Views/Settings.php:688
+msgid "Bing API"
+msgstr "Bing API"
+
+#: src/Views/Settings.php:334
+msgid "Show example"
+msgstr "Показать пример"
+
+#: src/Views/Settings.php:331
+msgid "Set the API key"
+msgstr "Укажите ключ API"
+
+#: src/Providers/IndexNow/IndexNow.php:19 src/Views/Settings.php:310
+#: src/Views/Settings.php:349
+msgid "IndexNow"
+msgstr "IndexNow"
+
+#: src/Views/Settings.php:475
+msgid "Key logging"
+msgstr "Логировать доступ к ключу"
+
+#: src/Views/Settings.php:495
+msgid "Cron events"
+msgstr "Логировать события Cron"
+
+#: src/Views/Settings.php:311
+msgid "IndexNow is an easy way for websites owners to instantly inform search engines about latest content changes on their website. In its simplest form, IndexNow is a simple ping so that search engines know that a URL and its content has been added, updated, or deleted, allowing search engines to quickly reflect this change in their search results."
+msgstr "IndexNow — это простой способ для владельцев веб-сайтов мгновенно информировать поисковые системы о последних изменениях содержимого на их сайте. В своей простейшей форме IndexNow — это простая проверка связи, благодаря которой поисковые системы узнают, что URL-адрес и его содержимое были добавлены, обновлены или удалены, что позволяет поисковым системам быстро отразить эти изменения в результатах поиска."
+
+#: src/Views/Settings.php:517
+msgid "Logs lifetime in days"
+msgstr "Длительность жизни журнала в днях"
+
+#: src/Views/Settings.php:515
+msgid "Lifetime"
+msgstr "Длительность жизни"
+
+#: src/Providers/Yandex/YandexIndexNow.php:19
+msgid "Yandex IndexNow"
+msgstr "Яндекс.IndexNow"
+
+#: src/Providers/Bing/BingWebmaster.php:25
+msgid "Bing Webmaster"
+msgstr "Bing.Вебмастер"
+
+#: src/Providers/Bing/BingIndexNow.php:19
+msgid "Bing IndexNow"
+msgstr "Bing.IndexNow"
+
+#: src/Views/Settings.php:456
+msgid "Module for logging incoming request from search engine and outgoing request from site."
+msgstr "Модуль для журналирования входящих запросов из поисковой системы и исходядищих запросов от сайта."
+
+#: src/Views/Settings.php:455
+msgid "Logs"
+msgstr "Журнал"
+
+#: src/Views/Settings.php:749
+msgid "Host ID"
+msgstr "Сайт"
+
+#: src/Views/Settings.php:320 src/Views/Settings.php:384
+#: src/Views/Settings.php:415 src/Views/Settings.php:446
+#: src/Views/Settings.php:465
+msgid "Enable"
+msgstr "Включить"
+
+#: src/Views/Settings.php:190
+msgid "Do you need help?"
+msgstr "Вам нужна помощь?"
+
+#: src/Views/Settings.php:764
+msgid "Token"
+msgstr "Токен доступа"
+
+#: src/Views/Settings.php:210
+msgid "Post Types"
+msgstr "Типы записей"
+
+#: src/Views/Settings.php:348 src/Views/Settings.php:361
+msgid "Bing"
+msgstr "Bing"
+
+#: src/Views/Settings.php:350 src/Views/Settings.php:423
+msgid "Yandex"
+msgstr "Яндекс"
+
+#: src/Main.php:102 src/Main.php:397 src/Views/WPOSA.php:1199
+msgid "Settings"
+msgstr " Настройки"
+
+#: src/Views/Settings.php:343
+msgid "Search Engine"
+msgstr "Поисковая система"
+
+#: src/Views/WPOSA.php:1031
+msgid "Choose Image"
+msgstr "Выберите изображение"
+
+#: src/Views/Settings.php:330 src/Views/Settings.php:697
+msgid "API Key"
+msgstr "Ключ API"
+
+#: src/Views/WPOSA.php:1009
+msgid "Choose File"
+msgstr "Выберите файл"
+
+#: src/Views/Settings.php:201
+msgid "General"
+msgstr "Основное"

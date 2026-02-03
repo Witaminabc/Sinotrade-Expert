@@ -1,0 +1,49 @@
+# Translation of Plugins - Enable SVG, WebP, and ICO Upload - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Enable SVG, WebP, and ICO Upload - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-01-08 10:25:29+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Enable SVG, WebP, and ICO Upload - Stable (latest release)\n"
+
+#. Plugin Name of the plugin
+#: itc-svg-upload.php
+msgid "Enable SVG, WebP, and ICO Upload"
+msgstr "Enable SVG, WebP, and ICO Upload"
+
+#. Plugin URI of the plugin
+#: itc-svg-upload.php
+msgid "https://ideastocode.com/plugins/enable-svg-WebP-ico-upload/"
+msgstr "https://ideastocode.com/plugins/enable-svg-WebP-ico-upload/"
+
+#. Description of the plugin
+#: itc-svg-upload.php
+msgid "This plugin will enable you to upload SVG, WebP & ICO files"
+msgstr "Этот плагин позволит вам загружать файлы SVG, WebP и ICO"
+
+#. Author of the plugin
+#: itc-svg-upload.php admin/partials/_about.php:4 admin/partials/_about.php:13
+msgid "ideasToCode"
+msgstr "ideasToCode"
+
+#. Author URI of the plugin
+#: itc-svg-upload.php
+msgid "http://ideastocode.com/"
+msgstr "http://ideastocode.com/"
+
+#: admin/partials/_settings.php:14
+msgid "Enable SVG Upload"
+msgstr "Включить загрузку SVG"
+
+#: admin/partials/_settings.php:27
+msgid "Enable WebP Upload"
+msgstr "Включить загрузку WebP"
+
+#: admin/partials/_settings.php:40
+msgid "Enable ICO Upload"
+msgstr "Включить загрузку ICO"

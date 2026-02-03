@@ -1,0 +1,10 @@
+.ready-change .s-ready-wrap .s-ready__block .s-ready__block-img{
+   display: none;
+}
+.ready-change .s-ready__block-hrefs .s-ready__block-href:nth-child(1) a,.ready-change .s-ready__block-hrefs .s-ready__block-href:nth-child(2) a{
+    font-weight: 500!important;
+}
+
+.ready-change .s-ready__block-hrefs .s-ready__block-href a{
+    font-weight: 400!important;
+}

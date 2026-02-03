@@ -1,0 +1,88 @@
+{
+    "name": "sinotrade/wordpress",
+    "description": "WordPress sinotrade сайт с управлением плагинами через Composer",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "sinotrade",
+            "email": "info@sinotrade.by"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://wpackagist.org"
+        }
+
+    ],
+    "require": {
+        "php": ">=7.4",
+        "johnpbloch/wordpress": "^6.0",
+        "composer/installers": "^2.0",
+
+        "wpackagist-plugin/advanced-custom-fields": "^5.12",
+        "wpackagist-plugin/tinymce-advanced": "^5.9",
+        "wpackagist-plugin/akismet": "^5.3",
+        "wpackagist-plugin/all-in-one-seo-pack": "^4.8",
+        "wpackagist-plugin/broken-link-checker-seo": "^1.2",
+        "wpackagist-plugin/contact-form-7": "^6.0",
+        "wpackagist-plugin/contact-form-cfdb7": "^1.2",
+        "wpackagist-plugin/cookie-law-info": "^3.2",
+        "wpackagist-plugin/easy-wp-smtp": "^2.10",
+        "wpackagist-plugin/add-search-to-menu": "^5.5",
+        "wpackagist-plugin/relevanssi": "^4.24",
+        "wpackagist-plugin/wp-fastest-cache": "^1.3",
+        "wpackagist-plugin/wp-sitemap-page": "^1.9",
+        "wpackagist-plugin/google-sitemap-generator": "^4.1",
+        "wpackagist-plugin/wordpress-seo": "^24.6"
+
+
+    },
+    "require-dev": {
+        "wp-cli/wp-cli": "^2.8",
+        "phpunit/phpunit": "^9.0",
+        "squizlabs/php_codesniffer": "^3.7",
+        "wp-coding-standards/wpcs": "^3.0",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+    },
+    "extra": {
+        "installer-paths": {
+            "wp-content/plugins/{$name}/": ["type:wordpress-plugin"],
+            "wp-content/themes/{$name}/": ["type:wordpress-theme"],
+            "wp-content/mu-plugins/{$name}/": ["type:wordpress-mu-plugin"]
+        },
+        "wordpress-install-dir": "/"
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "johnpbloch/wordpress-core-installer": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "ffraenz/private-composer-installer": true
+        },
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "platform-check": false,
+        "secure-http": false
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "chmod -R 755 wp-content",
+            "echo 'Установка завершена!'"
+        ],
+        "post-update-cmd": [
+            "chmod -R 755 wp-content",
+            "echo 'Обновление завершено!'"
+        ],
+        "test": "phpunit",
+        "phpcs": "phpcs",
+        "phpcbf": "phpcbf"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sinotrade\\": "app/"
+        }
+    }
+}

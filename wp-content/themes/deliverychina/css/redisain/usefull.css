@@ -1,0 +1,108 @@
+.s-usefull{
+    background-color: black;
+    padding: 100px 0 50px 0;
+    font-family: Gilroy;
+    overflow: hidden;
+
+}
+.s-usefull .s-usefull-wrap{
+    margin: 0 auto;
+}
+
+.s-usefull .s-usefull-wrap .s-usefull-title {
+    text-align: start;
+    margin: 0 auto 40px;
+    font-family: Gilroy;
+    font-weight: 400;
+    font-size: 54px;
+    line-height: 100%;
+    letter-spacing: 0;
+    color: #fff;
+    background-color: #000
+}
+
+.s-usefull .s-usefull-wrap .s-usefull__blocks {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 2rem
+}
+
+.s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block {
+    position: relative;
+    width: calc(100% / 4 - calc(6rem / 4))
+}
+
+.s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block .s-usefull__block-img img {
+    width: 100%
+}
+
+.s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block .s-usefull__block-title {
+    position: absolute;
+    /*margin: 0 auto;*/
+    max-width: 80%;
+    height: 100%;
+    top:0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    text-align: center;
+    /*top: 45%;*/
+    color: #fff;
+
+
+
+    font-family: Gilroy!important;
+    text-shadow: 1px 0 1px #000,
+    0 1px 1px #000,
+    -1px 0 1px #000,
+    0 -1px 1px #000;
+
+
+
+
+}
+
+.s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block .s-usefull__block-title:hover {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1)
+}
+
+.s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block {
+    overflow: hidden
+}
+.s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block {
+    font-size: 30px;
+}
+
+.s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block:hover .s-usefull__block-img, .s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block:hover .s-usefull__block-title {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1)
+}
+
+@media (min-width: 200px) and (max-width: 1024px) {
+    .s-usefull .s-usefull-wrap .s-usefull__blocks {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem
+    }
+
+    .s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block {
+        position: relative;
+        width: calc(100% / 2 - calc(1rem / 2))
+    }
+    .s-usefull .s-usefull-wrap .s-usefull__blocks .s-usefull__block {
+        font-size: 24px;
+    }
+    .s-usefull .s-usefull-wrap .s-usefull-title {
+        text-align: center;
+    }
+    }
